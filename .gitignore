@@ -1,24 +1,31 @@
-# Compiled class file
+# Java compiled files
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.nar
 *.ear
+
+# Logs
+*.log
+hs_err_pid*
+replay_pid*
+
+# Archives
 *.zip
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# Puzzle inputs
+*.csv
+
+# Metals (Scala language server)
+.metals/
+
+# VS Code settings
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Temporary files
+*.tmp
