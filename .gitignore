@@ -17,6 +17,7 @@ replay_pid*
 
 # Puzzle inputs
 *.csv
+*.txt
 
 # Metals (Scala language server)
 .metals/
